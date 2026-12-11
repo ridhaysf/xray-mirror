@@ -1,0 +1,23 @@
+{
+  "name": "xray-mirror",
+  "version": "1.0.0",
+  "description": "مراية الأشعة (مجاني): ارفع إيدك جدام الكاميرا وشوف شنو تحت الجلد. العظام والعضلات والأوتار والأوعية تنلبس على إيدك وتتحرك مع أصابعك، وتبدّل بينها بصوتك. كل شي على جهازك.",
+  "author": {
+    "name": "ridhaysf",
+    "url": "https://github.com/ridhaysf"
+  },
+  "homepage": "https://github.com/ridhaysf/xray-mirror",
+  "repository": "https://github.com/ridhaysf/xray-mirror",
+  "license": "MIT",
+  "keywords": [
+    "arabic",
+    "camera",
+    "hand-tracking",
+    "xray",
+    "anatomy",
+    "teachers"
+  ],
+  "skills": [
+    "./skill/"
+  ]
+}
